@@ -3,7 +3,15 @@
   "WorkspaceRootPath": "D:\\FantasyAdventure\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|d:\\fantasyadventure\\assets\\scripts\\player\\topdownplayercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|d:\\fantasyadventure\\assets\\scripts\\camera\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\camera\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|d:\\fantasyadventure\\assets\\scripts\\player\\playermovement3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playermovement3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|D:\\FantasyAdventure\\assets\\scripts\\player\\topdownplayercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\topdownplayercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -23,6 +31,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "CameraFollow.cs",
+              "DocumentMoniker": "D:\\FantasyAdventure\\Assets\\Scripts\\Camera\\CameraFollow.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Camera\\CameraFollow.cs",
+              "ToolTip": "D:\\FantasyAdventure\\Assets\\Scripts\\Camera\\CameraFollow.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Camera\\CameraFollow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T09:22:51.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerMovement3D.cs",
+              "DocumentMoniker": "D:\\FantasyAdventure\\Assets\\Scripts\\Player\\PlayerMovement3D.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerMovement3D.cs",
+              "ToolTip": "D:\\FantasyAdventure\\Assets\\Scripts\\Player\\PlayerMovement3D.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerMovement3D.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:34:58.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "TopDownPlayerController.cs",
               "DocumentMoniker": "D:\\FantasyAdventure\\Assets\\Scripts\\Player\\TopDownPlayerController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\TopDownPlayerController.cs",
@@ -30,12 +64,11 @@
               "RelativeToolTip": "Assets\\Scripts\\Player\\TopDownPlayerController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-10T11:09:13.577Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-10T11:09:13.577Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "NewMonoBehaviourScript.cs",
               "DocumentMoniker": "D:\\FantasyAdventure\\Assets\\Scripts\\NewMonoBehaviourScript.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\NewMonoBehaviourScript.cs",
