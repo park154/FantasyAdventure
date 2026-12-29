@@ -26,12 +26,19 @@ public class PlayerMovement3D : MonoBehaviour
         moveAction.action.Disable();
     }
 
+    public Vector3 FacingDirection { get; private set; }
+        = Vector3.back;
     private void Update()
     {
         Vector2 input = moveAction.action.ReadValue<Vector2>();
 
         Vector3 direction = new Vector3(input.x, 0f, input.y);
         direction = Vector3.ClampMagnitude(direction, 1f);
+
+        if (direction.sqrMagnitude > 0.001f)
+        {
+            FacingDirection = direction.normalized;
+        }
 
         if (controller.isGrounded && verticalSpeed < 0f)
         {
