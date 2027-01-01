@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class PlayerHealth : MonoBehaviour
@@ -6,10 +7,16 @@ public class PlayerHealth : MonoBehaviour
 
     private int currentHP;
 
+    public int CurrentHP => currentHP;
+    public int MaxHP => maxHP;
     public bool IsDead { get; private set; }
+
+    public event Action<int, int> HealthChanged;
+    public event Action Died;
 
     private void Awake()
     {
+        maxHP = Mathf.Max(1, maxHP);
         currentHP = maxHP;
     }
 
@@ -20,16 +27,15 @@ public class PlayerHealth : MonoBehaviour
 
         currentHP = Mathf.Max(0, currentHP - damage);
 
-        Debug.Log($"Player HP: {currentHP}/{maxHP}");
+        HealthChanged?.Invoke(currentHP, maxHP);
 
         if (currentHP == 0)
         {
             IsDead = true;
+            Died?.Invoke();
 
             GetComponent<PlayerMovement3D>().enabled = false;
             GetComponent<PlayerCombat>().enabled = false;
-
-            Debug.Log("Player Defeated");
         }
     }
 }

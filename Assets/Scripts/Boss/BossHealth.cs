@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class BossHealth : MonoBehaviour
@@ -6,8 +7,15 @@ public class BossHealth : MonoBehaviour
 
     private int currentHP;
 
+    public int CurrentHP => currentHP;
+    public int MaxHP => maxHP;
+
+    public event Action<int, int> HealthChanged;
+    public event Action Died;
+
     private void Awake()
     {
+        maxHP = Mathf.Max(1, maxHP);
         currentHP = maxHP;
     }
 
@@ -18,11 +26,11 @@ public class BossHealth : MonoBehaviour
 
         currentHP = Mathf.Max(0, currentHP - damage);
 
-        Debug.Log($"Boss HP: {currentHP}/{maxHP}");
+        HealthChanged?.Invoke(currentHP, maxHP);
 
         if (currentHP == 0)
         {
-            Debug.Log("Boss Defeated");
+            Died?.Invoke();
             Destroy(gameObject);
         }
     }
