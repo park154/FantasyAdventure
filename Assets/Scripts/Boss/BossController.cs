@@ -28,6 +28,21 @@ public class BossController : MonoBehaviour
     [SerializeField] private float telegraphTime = 0.8f;
     [SerializeField] private float recoveryTime = 1f;
 
+    private enum AttackPattern
+    {
+        CircleSlam,
+        ForwardStrike
+    }
+
+    [Header("Second Attack")]
+    [SerializeField] private GameObject lineWarning;
+    [SerializeField] private float lineAttackWidth = 2f;
+    [SerializeField] private float lineAttackLength = 3.5f;
+
+    private AttackPattern selectedPattern;
+    private Vector3 lockedAttackDirection = Vector3.forward;
+    private bool nextAttackIsLine = false;
+
     private CharacterController controller;
     private PlayerHealth playerHealth;
 
@@ -45,6 +60,11 @@ public class BossController : MonoBehaviour
 
         if (attackWarning != null)
             attackWarning.SetActive(false);
+
+        if (lineWarning != null)
+        {
+            lineWarning.SetActive(false);
+        }
     }
 
     private void Update()
@@ -139,14 +159,40 @@ public class BossController : MonoBehaviour
 
         difference.y = 0f;
 
-        if (difference.sqrMagnitude <= attackRadius * attackRadius)
+        bool isHit = false;
+
+        if (selectedPattern == AttackPattern.CircleSlam)
         {
-            playerHealth.TakeDamage(attackDamage);
-            Debug.Log("Boss Attack Hit!");
+            isHit =
+                difference.sqrMagnitude
+                <= attackRadius * attackRadius;
         }
         else
         {
-            Debug.Log("Boss Attack Miss!");
+            float forwardDistance =
+                Vector3.Dot(difference, lockedAttackDirection);
+
+            Vector3 rightDirection =
+                Vector3.Cross(Vector3.up, lockedAttackDirection);
+
+            float sideDistance = Mathf.Abs(
+                Vector3.Dot(difference, rightDirection)
+            );
+
+            isHit =
+                forwardDistance >= 0f &&
+                forwardDistance <= lineAttackLength &&
+                sideDistance <= lineAttackWidth * 0.5f;
+        }
+
+        if (isHit)
+        {
+            playerHealth.TakeDamage(attackDamage);
+            Debug.Log($"Boss {selectedPattern}: Hit!");
+        }
+        else
+        {
+            Debug.Log($"Boss {selectedPattern}: Miss!");
         }
     }
 
@@ -155,16 +201,63 @@ public class BossController : MonoBehaviour
         state = next;
 
         if (attackWarning != null)
-        {
-            attackWarning.SetActive(
-                state == BossState.Telegraph
-            );
-        }
+            attackWarning.SetActive(false);
+
+        if (lineWarning != null)
+            lineWarning.SetActive(false);
 
         switch (state)
         {
             case BossState.Telegraph:
+
                 stateTimer = telegraphTime;
+
+                selectedPattern = nextAttackIsLine
+                    ? AttackPattern.ForwardStrike
+                    : AttackPattern.CircleSlam;
+
+                nextAttackIsLine = !nextAttackIsLine;
+
+                Vector3 toPlayer =
+                    player.position - transform.position;
+
+                toPlayer.y = 0f;
+
+                if (toPlayer.sqrMagnitude > 0.001f)
+                    lockedAttackDirection = toPlayer.normalized;
+
+                if (selectedPattern == AttackPattern.CircleSlam)
+                {
+                    if (attackWarning != null)
+                        attackWarning.SetActive(true);
+                }
+                else
+                {
+                    if (lineWarning != null)
+                    {
+                        Vector3 center =
+                            transform.position
+                            + lockedAttackDirection
+                            * (lineAttackLength * 0.5f);
+
+                        center.y = transform.position.y + 0.04f;
+
+                        lineWarning.transform.SetPositionAndRotation(
+                            center,
+                            Quaternion.LookRotation(lockedAttackDirection)
+                        );
+
+                        lineWarning.transform.localScale =
+                            new Vector3(
+                                lineAttackWidth,
+                                0.02f,
+                                lineAttackLength
+                            );
+
+                        lineWarning.SetActive(true);
+                    }
+                }
+
                 break;
 
             case BossState.Recovery:
@@ -172,6 +265,6 @@ public class BossController : MonoBehaviour
                 break;
         }
 
-        Debug.Log($"Boss State: {state}");
+        Debug.Log($"Boss State: {state}, Pattern: {selectedPattern}");
     }
 }

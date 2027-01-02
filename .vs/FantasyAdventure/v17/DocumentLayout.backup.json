@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "D:\\FantasyAdventure\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|D:\\FantasyAdventure\\assets\\scripts\\player\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|d:\\fantasyadventure\\assets\\scripts\\boss\\bosscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|D:\\FantasyAdventure\\assets\\scripts\\boss\\bosscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boss\\bosscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|D:\\FantasyAdventure\\assets\\scripts\\boss\\bosshealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|d:\\fantasyadventure\\assets\\scripts\\boss\\bosshealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boss\\bosshealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|D:\\FantasyAdventure\\assets\\scripts\\player\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EDA322BB-4A6A-68DD-C9EE-70177E26E5CD}|Assembly-CSharp.csproj|D:\\FantasyAdventure\\assets\\scripts\\player\\playercombat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,24 +42,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "BossController.cs",
               "DocumentMoniker": "D:\\FantasyAdventure\\Assets\\Scripts\\Boss\\BossController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Boss\\BossController.cs",
               "ToolTip": "D:\\FantasyAdventure\\Assets\\Scripts\\Boss\\BossController.cs",
               "RelativeToolTip": "Assets\\Scripts\\Boss\\BossController.cs",
-              "ViewState": "AgIAAHMAAAAAAAAAAAAQwJgAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAuwK0AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-31T12:45:05.117Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "PlayerHealth.cs",
               "DocumentMoniker": "D:\\FantasyAdventure\\Assets\\Scripts\\Player\\PlayerHealth.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerHealth.cs",
@@ -67,20 +67,20 @@
               "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerHealth.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-31T12:34:17.928Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-31T12:34:17.928Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "BossHealth.cs",
               "DocumentMoniker": "D:\\FantasyAdventure\\Assets\\Scripts\\Boss\\BossHealth.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Boss\\BossHealth.cs",
               "ToolTip": "D:\\FantasyAdventure\\Assets\\Scripts\\Boss\\BossHealth.cs",
               "RelativeToolTip": "Assets\\Scripts\\Boss\\BossHealth.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T13:23:42.479Z"
+              "WhenOpened": "2026-12-29T13:23:42.479Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
