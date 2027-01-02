@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: e3cffe0d5433dcd428b0df0803f5c095
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6153590314204658878
+    second: ScoutSprint_0
+  - first:
+      213: 787445703846319583
+    second: ScoutSprint_1
+  - first:
+      213: -1390915451037018459
+    second: ScoutSprint_2
+  - first:
+      213: 8079059200858294128
+    second: ScoutSprint_3
+  - first:
+      213: 8321667696004142411
+    second: ScoutSprint_4
+  - first:
+      213: -3313390716011835360
+    second: ScoutSprint_5
+  - first:
+      213: 1102347297374247381
+    second: ScoutSprint_6
+  - first:
+      213: -6140479957896336011
+    second: ScoutSprint_7
+  - first:
+      213: 2681841932752379531
+    second: ScoutSprint_8
+  - first:
+      213: -617743289225414047
+    second: ScoutSprint_9
+  - first:
+      213: 3107552274688807051
+    second: ScoutSprint_10
+  - first:
+      213: 4305996452772937872
+    second: ScoutSprint_11
+  - first:
+      213: 842953611786768243
+    second: ScoutSprint_12
+  - first:
+      213: -5081296300557024814
+    second: ScoutSprint_13
+  - first:
+      213: 9050226800488083002
+    second: ScoutSprint_14
+  - first:
+      213: 2186463036688744473
+    second: ScoutSprint_15
+  - first:
+      213: -8631144073170607504
+    second: ScoutSprint_16
+  - first:
+      213: -8741479352830778522
+    second: ScoutSprint_17
+  - first:
+      213: 1712375006305438
+    second: ScoutSprint_18
+  - first:
+      213: -4148874235700010526
+    second: ScoutSprint_19
+  - first:
+      213: -7179440500740631686
+    second: ScoutSprint_20
+  - first:
+      213: 4470053370803797513
+    second: ScoutSprint_21
+  - first:
+      213: 427492500345008178
+    second: ScoutSprint_22
+  - first:
+      213: -6366818746475403651
+    second: ScoutSprint_23
+  - first:
+      213: 9021099480285727638
+    second: ScoutSprint_24
+  - first:
+      213: -5740517008881267657
+    second: ScoutSprint_25
+  - first:
+      213: 804776026610054912
+    second: ScoutSprint_26
+  - first:
+      213: 3587803803165215173
+    second: ScoutSprint_27
+  - first:
+      213: -8402999181818099113
+    second: ScoutSprint_28
+  - first:
+      213: 3444782939901650754
+    second: ScoutSprint_29
+  - first:
+      213: 7196921978265641078
+    second: ScoutSprint_30
+  - first:
+      213: 5243232421885142064
+    second: ScoutSprint_31
+  - first:
+      213: 6179514082064179048
+    second: ScoutSprint_32
+  - first:
+      213: 995472599968495871
+    second: ScoutSprint_33
+  - first:
+      213: -5364142005022421627
+    second: ScoutSprint_34
+  - first:
+      213: -5624113529254909012
+    second: ScoutSprint_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ScoutSprint_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 415
+        width: 79
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebcf373a9c1f56550800000000000000
+      internalID: 6153590314204658878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_1
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 425
+        width: 81
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5daa112b19dea00800000000000000
+      internalID: 787445703846319583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_2
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 425
+        width: 83
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6165444c972bce0800000000000000
+      internalID: -1390915451037018459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_3
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 426
+        width: 82
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077828ad9859e1070800000000000000
+      internalID: 8079059200858294128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_4
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 415
+        width: 78
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b459b2feda08c7370800000000000000
+      internalID: 8321667696004142411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_5
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 425
+        width: 81
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020990ae2b87402d0800000000000000
+      internalID: -3313390716011835360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_6
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 425
+        width: 79
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d99a17c6035c4f00800000000000000
+      internalID: 1102347297374247381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_7
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 426
+        width: 81
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57dee2f0302a8caa0800000000000000
+      internalID: -6140479957896336011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_8
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 415
+        width: 82
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ed3716701d73520800000000000000
+      internalID: 2681841932752379531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_9
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 418
+        width: 88
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a765b50c55d67f0800000000000000
+      internalID: -617743289225414047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_10
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 415
+        width: 99
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8098cd445e302b20800000000000000
+      internalID: 3107552274688807051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_11
+      rect:
+        serializedVersion: 2
+        x: 2168
+        y: 415
+        width: 81
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0908f9ba5f8f1cb30800000000000000
+      internalID: 4305996452772937872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_12
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 223
+        width: 91
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fcea008d5c2bb00800000000000000
+      internalID: 842953611786768243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_13
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 223
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1cacebfeb9b79b0800000000000000
+      internalID: -5081296300557024814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_14
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 224
+        width: 88
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3eefcb235dd89d70800000000000000
+      internalID: 9050226800488083002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_15
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 240
+        width: 107
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910ca582c80e75e10800000000000000
+      internalID: 2186463036688744473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_16
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 223
+        width: 93
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072a279f134083880800000000000000
+      internalID: -8631144073170607504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_17
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 223
+        width: 89
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6632c1bc7d600b680800000000000000
+      internalID: -8741479352830778522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_18
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 224
+        width: 90
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c19ff5565160000800000000000000
+      internalID: 1712375006305438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_19
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 238
+        width: 109
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1a4534ddc3c66c0800000000000000
+      internalID: -4148874235700010526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_20
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 223
+        width: 93
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a735d4327e08d5c90800000000000000
+      internalID: -7179440500740631686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_21
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 226
+        width: 98
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e3ccd7bd1d80e30800000000000000
+      internalID: 4470053370803797513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_22
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 223
+        width: 118
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23035330a22cee500800000000000000
+      internalID: 427492500345008178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_23
+      rect:
+        serializedVersion: 2
+        x: 2163
+        y: 223
+        width: 86
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76290b351484a7a0800000000000000
+      internalID: -6366818746475403651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_24
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 31
+        width: 73
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b44e57e22613d70800000000000000
+      internalID: 9021099480285727638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_25
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 35
+        width: 74
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c4b8ae1369550b0800000000000000
+      internalID: -5740517008881267657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_26
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 32
+        width: 80
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007b7d548832b2b00800000000000000
+      internalID: 804776026610054912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_27
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 45
+        width: 84
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9457bcc807ac130800000000000000
+      internalID: 3587803803165215173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_28
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 31
+        width: 75
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a85dfd3cc826b80800000000000000
+      internalID: -8402999181818099113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_29
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 35
+        width: 75
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247e92525d35ecf20800000000000000
+      internalID: 3444782939901650754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_30
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 32
+        width: 82
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670a9b6886a90e360800000000000000
+      internalID: 7196921978265641078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_31
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 43
+        width: 84
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034664d9b14b3c840800000000000000
+      internalID: 5243232421885142064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_32
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 31
+        width: 83
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f95f1315b02c550800000000000000
+      internalID: 6179514082064179048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_33
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 33
+        width: 85
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8b1c03e01a0dd00800000000000000
+      internalID: 995472599968495871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_34
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 31
+        width: 98
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d03e1544dbe85b0800000000000000
+      internalID: -5364142005022421627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScoutSprint_35
+      rect:
+        serializedVersion: 2
+        x: 2170
+        y: 31
+        width: 75
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cabea400b8223f1b0800000000000000
+      internalID: -5624113529254909012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ScoutSprint_0: 6153590314204658878
+      ScoutSprint_1: 787445703846319583
+      ScoutSprint_10: 3107552274688807051
+      ScoutSprint_11: 4305996452772937872
+      ScoutSprint_12: 842953611786768243
+      ScoutSprint_13: -5081296300557024814
+      ScoutSprint_14: 9050226800488083002
+      ScoutSprint_15: 2186463036688744473
+      ScoutSprint_16: -8631144073170607504
+      ScoutSprint_17: -8741479352830778522
+      ScoutSprint_18: 1712375006305438
+      ScoutSprint_19: -4148874235700010526
+      ScoutSprint_2: -1390915451037018459
+      ScoutSprint_20: -7179440500740631686
+      ScoutSprint_21: 4470053370803797513
+      ScoutSprint_22: 427492500345008178
+      ScoutSprint_23: -6366818746475403651
+      ScoutSprint_24: 9021099480285727638
+      ScoutSprint_25: -5740517008881267657
+      ScoutSprint_26: 804776026610054912
+      ScoutSprint_27: 3587803803165215173
+      ScoutSprint_28: -8402999181818099113
+      ScoutSprint_29: 3444782939901650754
+      ScoutSprint_3: 8079059200858294128
+      ScoutSprint_30: 7196921978265641078
+      ScoutSprint_31: 5243232421885142064
+      ScoutSprint_32: 6179514082064179048
+      ScoutSprint_33: 995472599968495871
+      ScoutSprint_34: -5364142005022421627
+      ScoutSprint_35: -5624113529254909012
+      ScoutSprint_4: 8321667696004142411
+      ScoutSprint_5: -3313390716011835360
+      ScoutSprint_6: 1102347297374247381
+      ScoutSprint_7: -6140479957896336011
+      ScoutSprint_8: 2681841932752379531
+      ScoutSprint_9: -617743289225414047
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

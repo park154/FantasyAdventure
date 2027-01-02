@@ -14,6 +14,7 @@ public class PlayerCombat : MonoBehaviour
     [SerializeField] private int attackDamage = 1;
 
     private PlayerMovement3D movement;
+    public float LastSwing { get; private set; } = -10f;
     private float nextAttackTime;
 
     private void Awake()
@@ -42,6 +43,7 @@ public class PlayerCombat : MonoBehaviour
             && Time.time >= nextAttackTime)
         {
             Attack();
+            LastSwing = Time.time;
             nextAttackTime = Time.time + attackCooldown;
         }
     }

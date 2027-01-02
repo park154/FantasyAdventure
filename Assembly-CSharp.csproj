@@ -67,6 +67,8 @@
     <Compile Include="Assets\Scripts\Player\PlayerCombat.cs" />
     <Compile Include="Assets\Scripts\Player\TopDownPlayerController.cs" />
     <Compile Include="Assets\Scripts\Camera\CameraFollow.cs" />
+    <Compile Include="Assets\Scripts\CourtPillar.cs" />
+    <Compile Include="Assets\Scripts\MoonFighter.cs" />
     <Compile Include="Assets\Scripts\Player\PlayerHealth.cs" />
     <Compile Include="Assets\Scripts\Boss\BossHealth.cs" />
   </ItemGroup>

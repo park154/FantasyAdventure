@@ -1,0 +1,3757 @@
+fileFormatVersion: 2
+guid: 7fffa835bf313644cb83204acf8c0c49
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 443207351427095304
+    second: Fighters_0
+  - first:
+      213: 503345046409505008
+    second: Fighters_1
+  - first:
+      213: 1483065454358146387
+    second: Fighters_2
+  - first:
+      213: -438580088245269610
+    second: Fighters_3
+  - first:
+      213: -3152101297441424815
+    second: Fighters_4
+  - first:
+      213: -9137387801819308723
+    second: Fighters_5
+  - first:
+      213: 4532258243296970525
+    second: Fighters_6
+  - first:
+      213: -1301166925858713067
+    second: Fighters_7
+  - first:
+      213: -4775405023611944568
+    second: Fighters_8
+  - first:
+      213: 5705076066860694702
+    second: Fighters_9
+  - first:
+      213: -3963810674086814571
+    second: Fighters_10
+  - first:
+      213: -7330624355639778091
+    second: Fighters_11
+  - first:
+      213: -2302868301631758450
+    second: Fighters_12
+  - first:
+      213: -1289469465999704799
+    second: Fighters_13
+  - first:
+      213: -3961451671719099164
+    second: Fighters_14
+  - first:
+      213: -5919715161895249102
+    second: Fighters_15
+  - first:
+      213: 6461405278065480252
+    second: Fighters_16
+  - first:
+      213: -7723288109719766343
+    second: Fighters_17
+  - first:
+      213: 2280264736215964087
+    second: Fighters_18
+  - first:
+      213: -4469794963697672354
+    second: Fighters_19
+  - first:
+      213: 1125198641919581791
+    second: Fighters_20
+  - first:
+      213: -6173894075187810700
+    second: Fighters_21
+  - first:
+      213: 7362450558603178906
+    second: Fighters_22
+  - first:
+      213: -9027580190631896053
+    second: Fighters_23
+  - first:
+      213: -8404140103811329405
+    second: Fighters_24
+  - first:
+      213: -2178911211717325865
+    second: Fighters_25
+  - first:
+      213: -1562545905209070599
+    second: Fighters_26
+  - first:
+      213: -1541507292434712419
+    second: Fighters_27
+  - first:
+      213: 6377068749126873172
+    second: Fighters_28
+  - first:
+      213: 530532878415333228
+    second: Fighters_29
+  - first:
+      213: -1129496080826837954
+    second: Fighters_30
+  - first:
+      213: 6927905425382377930
+    second: Fighters_31
+  - first:
+      213: 1790310424144185792
+    second: Fighters_32
+  - first:
+      213: -6012501994184879113
+    second: Fighters_33
+  - first:
+      213: 1528382344908101125
+    second: Fighters_34
+  - first:
+      213: 6920663146447038444
+    second: Fighters_35
+  - first:
+      213: -2598970322453817693
+    second: Fighters_36
+  - first:
+      213: 8678822430521440324
+    second: Fighters_37
+  - first:
+      213: 203149484647680854
+    second: Fighters_38
+  - first:
+      213: -7871859856803421893
+    second: Fighters_39
+  - first:
+      213: 6118573389683286
+    second: Fighters_40
+  - first:
+      213: 2639092010863964912
+    second: Fighters_41
+  - first:
+      213: 8140082617213348753
+    second: Fighters_42
+  - first:
+      213: 5148826145036466349
+    second: Fighters_43
+  - first:
+      213: 2091272142884098810
+    second: Fighters_44
+  - first:
+      213: -1996788702136375744
+    second: Fighters_45
+  - first:
+      213: -7384761649045450276
+    second: Fighters_46
+  - first:
+      213: 6827814793109936657
+    second: Fighters_47
+  - first:
+      213: -4494247257500757055
+    second: Fighters_48
+  - first:
+      213: -8940726312028782513
+    second: Fighters_49
+  - first:
+      213: -3879472028058816153
+    second: Fighters_50
+  - first:
+      213: 3146644913301211950
+    second: Fighters_51
+  - first:
+      213: -9213616821787647452
+    second: Fighters_52
+  - first:
+      213: -425980597499009444
+    second: Fighters_53
+  - first:
+      213: 919071935287325446
+    second: Fighters_54
+  - first:
+      213: 459326399591293943
+    second: Fighters_55
+  - first:
+      213: -2894216533105988204
+    second: Fighters_56
+  - first:
+      213: 5147333720163328457
+    second: Fighters_57
+  - first:
+      213: 8078262372956235824
+    second: Fighters_58
+  - first:
+      213: 3429550440841875515
+    second: Fighters_59
+  - first:
+      213: 3417562581216049864
+    second: Fighters_60
+  - first:
+      213: 7089332232296263003
+    second: Fighters_61
+  - first:
+      213: 1836299982777827696
+    second: Fighters_62
+  - first:
+      213: 1410268669745575549
+    second: Fighters_63
+  - first:
+      213: 4859415633220996090
+    second: Fighters_64
+  - first:
+      213: -3582350831831331768
+    second: Fighters_65
+  - first:
+      213: 523666839500056685
+    second: Fighters_66
+  - first:
+      213: 1316470776581242462
+    second: Fighters_67
+  - first:
+      213: 6872266057905915622
+    second: Fighters_68
+  - first:
+      213: -4720978619403315715
+    second: Fighters_69
+  - first:
+      213: -8302095367155355984
+    second: Fighters_70
+  - first:
+      213: -4070041267783922398
+    second: Fighters_71
+  - first:
+      213: 3776756351178887476
+    second: Fighters_72
+  - first:
+      213: 5345139252154174030
+    second: Fighters_73
+  - first:
+      213: 1496819679920001523
+    second: Fighters_74
+  - first:
+      213: 7267935443765062888
+    second: Fighters_75
+  - first:
+      213: 8549135878849424117
+    second: Fighters_76
+  - first:
+      213: -5841084703785560441
+    second: Fighters_77
+  - first:
+      213: 4517657173206705999
+    second: Fighters_78
+  - first:
+      213: 6953286911959994847
+    second: Fighters_79
+  - first:
+      213: 123666753910319884
+    second: Fighters_80
+  - first:
+      213: -3874409132668163146
+    second: Fighters_81
+  - first:
+      213: 999546651169973230
+    second: Fighters_82
+  - first:
+      213: 5537063718388053070
+    second: Fighters_83
+  - first:
+      213: 5783416854407688571
+    second: Fighters_84
+  - first:
+      213: 4120364844689466721
+    second: Fighters_85
+  - first:
+      213: 5226010984491655978
+    second: Fighters_86
+  - first:
+      213: 395675919596499881
+    second: Fighters_87
+  - first:
+      213: 8445375061861909683
+    second: Fighters_88
+  - first:
+      213: -5457383229798533174
+    second: Fighters_89
+  - first:
+      213: -7133586441153260930
+    second: Fighters_90
+  - first:
+      213: -2851144783131288798
+    second: Fighters_91
+  - first:
+      213: -3405184275456367650
+    second: Fighters_92
+  - first:
+      213: 1640446385950217999
+    second: Fighters_93
+  - first:
+      213: 3185793623350341786
+    second: Fighters_94
+  - first:
+      213: 7944801274204628364
+    second: Fighters_95
+  - first:
+      213: -5558404705671690370
+    second: Fighters_96
+  - first:
+      213: -4036908631129371777
+    second: Fighters_97
+  - first:
+      213: -2447380751666235345
+    second: Fighters_98
+  - first:
+      213: 4761476636605003188
+    second: Fighters_99
+  - first:
+      213: 2842822381344835063
+    second: Fighters_100
+  - first:
+      213: -2491043647690335789
+    second: Fighters_101
+  - first:
+      213: 2340064448594385410
+    second: Fighters_102
+  - first:
+      213: 1422117064180257341
+    second: Fighters_103
+  - first:
+      213: 7911514208590011899
+    second: Fighters_104
+  - first:
+      213: 3939465902114071994
+    second: Fighters_105
+  - first:
+      213: 8011384940478836531
+    second: Fighters_106
+  - first:
+      213: -8483874213934996330
+    second: Fighters_107
+  - first:
+      213: -2255216967942148897
+    second: Fighters_108
+  - first:
+      213: -3501615620936260885
+    second: Fighters_109
+  - first:
+      213: -4151612985772662457
+    second: Fighters_110
+  - first:
+      213: 1622757278400215871
+    second: Fighters_111
+  - first:
+      213: -660352537336482551
+    second: Fighters_112
+  - first:
+      213: 3154116106670983859
+    second: Fighters_113
+  - first:
+      213: -6951584252151822889
+    second: Fighters_114
+  - first:
+      213: 3244448065079320396
+    second: Fighters_115
+  - first:
+      213: 107686841249344973
+    second: Fighters_116
+  - first:
+      213: -6576908050692036053
+    second: Fighters_117
+  - first:
+      213: -979480336160267126
+    second: Fighters_118
+  - first:
+      213: 5328604241149380298
+    second: Fighters_119
+  - first:
+      213: 4487810865160192599
+    second: Fighters_120
+  - first:
+      213: -7772094137844764207
+    second: Fighters_121
+  - first:
+      213: -32960214540658637
+    second: Fighters_122
+  - first:
+      213: 1404764763799786874
+    second: Fighters_123
+  - first:
+      213: 530331737940266912
+    second: Fighters_124
+  - first:
+      213: -2706047877860684595
+    second: Fighters_125
+  - first:
+      213: -3261706277197682046
+    second: Fighters_126
+  - first:
+      213: -21825042195942142
+    second: Fighters_127
+  - first:
+      213: 2002635488063191503
+    second: Fighters_128
+  - first:
+      213: -6098768184387804429
+    second: Fighters_129
+  - first:
+      213: 4290342988159803269
+    second: Fighters_130
+  - first:
+      213: -7434184615525306816
+    second: Fighters_131
+  - first:
+      213: -7679335526858713824
+    second: Fighters_132
+  - first:
+      213: -8101279625876046593
+    second: Fighters_133
+  - first:
+      213: 4477664715103490762
+    second: Fighters_134
+  - first:
+      213: -6249735868408491134
+    second: Fighters_135
+  - first:
+      213: 5006162547216834497
+    second: Fighters_136
+  - first:
+      213: 1853111018956572341
+    second: Fighters_137
+  - first:
+      213: 252497294366852561
+    second: Fighters_138
+  - first:
+      213: 80952797099276508
+    second: Fighters_139
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fighters_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 927
+        width: 83
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b57a7ecb6962600800000000000000
+      internalID: 443207351427095304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 521
+        height: 1008
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8e0b227ad3cf600800000000000000
+      internalID: 503345046409505008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_2
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 985
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35daba15c28e49410800000000000000
+      internalID: 1483065454358146387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_3
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 989
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bc492cbb9d9e9f0800000000000000
+      internalID: -438580088245269610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 985
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ab4fd029c7144d0800000000000000
+      internalID: -3152101297441424815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_5
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 958
+        width: 49
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d9299c43a713180800000000000000
+      internalID: -9137387801819308723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_6
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 993
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d174d0efbd0d5ee30800000000000000
+      internalID: 4532258243296970525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_7
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 959
+        width: 29
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51254b6239351fde0800000000000000
+      internalID: -1301166925858713067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_8
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 927
+        width: 81
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8818ef4ae6a5abdb0800000000000000
+      internalID: -4775405023611944568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_9
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 551
+        width: 285
+        height: 455
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac70ddb4708c2f40800000000000000
+      internalID: 5705076066860694702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_10
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 995
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c572e6137bdf8c0800000000000000
+      internalID: -3963810674086814571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_11
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 975
+        width: 47
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4a344ecf3644a90800000000000000
+      internalID: -7330624355639778091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_12
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 941
+        width: 69
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f5bb41b719a00e0800000000000000
+      internalID: -2302868301631758450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_13
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 0
+        width: 528
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12dff524a52ea1ee0800000000000000
+      internalID: -1289469465999704799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_14
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 959
+        width: 21
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e44e4871b81609c0800000000000000
+      internalID: -3961451671719099164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_15
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 945
+        width: 54
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b5dbb9c62f8dda0800000000000000
+      internalID: -5919715161895249102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_16
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 990
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c325deccdd58ba950800000000000000
+      internalID: 6461405278065480252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_17
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 990
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bab72a426e51d490800000000000000
+      internalID: -7723288109719766343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_18
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 991
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9900c32b025af10800000000000000
+      internalID: 2280264736215964087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_19
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 998
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f58f9992918f1c0800000000000000
+      internalID: -4469794963697672354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_20
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 989
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e5e5904328d9f00800000000000000
+      internalID: 1125198641919581791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_21
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 978
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47eaa8f9c0ce15aa0800000000000000
+      internalID: -6173894075187810700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_22
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 969
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a933bed66cdac2660800000000000000
+      internalID: 7362450558603178906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_23
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 950
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c580495a797b280800000000000000
+      internalID: -9027580190631896053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_24
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 961
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38216b54a1f7e5b80800000000000000
+      internalID: -8404140103811329405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_25
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 981
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db097c1cc3f2c1e0800000000000000
+      internalID: -2178911211717325865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_26
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 977
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fba5c627c8b05ae0800000000000000
+      internalID: -1562545905209070599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_27
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 975
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9831c7e8477b9ae0800000000000000
+      internalID: -1541507292434712419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_28
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 975
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450b3fb7d36ef7850800000000000000
+      internalID: 6377068749126873172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_29
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 865
+        width: 31
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c678c9f87d4dc5700800000000000000
+      internalID: 530532878415333228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_30
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 901
+        width: 65
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34de1f7c493350f0800000000000000
+      internalID: -1129496080826837954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_31
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 941
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac90b6d574dd42060800000000000000
+      internalID: 6927905425382377930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_32
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 933
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c90bc468d578d810800000000000000
+      internalID: 1790310424144185792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_33
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 909
+        width: 41
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f35849ba4d4f8ca0800000000000000
+      internalID: -6012501994184879113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_34
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 867
+        width: 103
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506d93d15a7e53510800000000000000
+      internalID: 1528382344908101125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_35
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 935
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7ec16e6722b0060800000000000000
+      internalID: 6920663146447038444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_36
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 915
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a69b5cf24a9eebd0800000000000000
+      internalID: -2598970322453817693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_37
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 929
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4483ce7a40f517870800000000000000
+      internalID: 8678822430521440324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_38
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 928
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b8ab4416bb1d200800000000000000
+      internalID: 203149484647680854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_39
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 651
+        width: 155
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b312399ca2981c290800000000000000
+      internalID: -7871859856803421893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_40
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 852
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a9c616fccb51000800000000000000
+      internalID: 6118573389683286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_41
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 853
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f23e1d8330ff9420800000000000000
+      internalID: 2639092010863964912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_42
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 809
+        width: 61
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b6559230267f070800000000000000
+      internalID: 8140082617213348753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_43
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 913
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da87429691e447740800000000000000
+      internalID: 5148826145036466349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_44
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 793
+        width: 55
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2d6451fe0b50d10800000000000000
+      internalID: 2091272142884098810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_45
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 847
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046e5ad314bf944e0800000000000000
+      internalID: -1996788702136375744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_46
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 857
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1d7b5086e048990800000000000000
+      internalID: -7384761649045450276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_47
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 849
+        width: 23
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a9977016541ce50800000000000000
+      internalID: 6827814793109936657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_48
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 874
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3d4eb4ee931a1c0800000000000000
+      internalID: -4494247257500757055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_49
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 892
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4049890ac82ce380800000000000000
+      internalID: -8940726312028782513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_50
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 861
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7617d7baeb8592ac0800000000000000
+      internalID: -3879472028058816153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_51
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 823
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bcb9380e02bab20800000000000000
+      internalID: 3146644913301211950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_52
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 503
+        width: 159
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422a8c00158a22080800000000000000
+      internalID: -9213616821787647452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_53
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 845
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56ecdc47ec961af0800000000000000
+      internalID: -425980597499009444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_54
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 899
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603f4d14e0331cc00800000000000000
+      internalID: 919071935287325446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_55
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 799
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f329934deadf5600800000000000000
+      internalID: 459326399591293943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_56
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 785
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49da729b56da5d7d0800000000000000
+      internalID: -2894216533105988204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_57
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 751
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1a9ba2fb00f6740800000000000000
+      internalID: 5147333720163328457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_58
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 747
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038e576e3d0cb1070800000000000000
+      internalID: 8078262372956235824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_59
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 725
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b301aa594f5389f20800000000000000
+      internalID: 3429550440841875515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_60
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 735
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cabc038f0f9d6f20800000000000000
+      internalID: 3417562581216049864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_61
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 549
+        width: 141
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5deeb8ba1e526260800000000000000
+      internalID: 7089332232296263003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_62
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 699
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071478eea19db7910800000000000000
+      internalID: 1836299982777827696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_63
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 671
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d763c0a12e7429310800000000000000
+      internalID: 1410268669745575549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_64
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 655
+        width: 15
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb0e1aa5cc107340800000000000000
+      internalID: 4859415633220996090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_65
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 639
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c4ed706eee84ec0800000000000000
+      internalID: -3582350831831331768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_66
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 653
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d686d0d4730744700800000000000000
+      internalID: 523666839500056685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_67
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 622
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ebe43423b054210800000000000000
+      internalID: 1316470776581242462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_68
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 617
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6c47f91913f5f50800000000000000
+      internalID: 6872266057905915622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_69
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 623
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5504e55f6bb7eb0800000000000000
+      internalID: -4720978619403315715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_70
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 620
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bee94dff3809cc80800000000000000
+      internalID: -8302095367155355984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_71
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 607
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d0f8ce70f4487c0800000000000000
+      internalID: -4070041267783922398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_72
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 589
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431d73b24ebb96430800000000000000
+      internalID: 3776756351178887476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_73
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 590
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a85af74dfbd2a40800000000000000
+      internalID: 5345139252154174030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_74
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 591
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f112728195c5c410800000000000000
+      internalID: 1496819679920001523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_75
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 597
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec661867c4ecd460800000000000000
+      internalID: 7267935443765062888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_76
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 529
+        width: 33
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5faed5b59c1a4a670800000000000000
+      internalID: 8549135878849424117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_77
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 563
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786d4e7c86c40fea0800000000000000
+      internalID: -5841084703785560441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_78
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 571
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f472bf17341f1be30800000000000000
+      internalID: 4517657173206705999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_79
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 577
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd19fb83b990f7060800000000000000
+      internalID: 6953286911959994847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_80
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 583
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ba959e14a57b100800000000000000
+      internalID: 123666753910319884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_81
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 479
+        width: 23
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbe8ccdb655b3ac0800000000000000
+      internalID: -3874409132668163146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_82
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 544
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3ea67226a1fdd00800000000000000
+      internalID: 999546651169973230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_83
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 543
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4439318d1a97dc40800000000000000
+      internalID: 5537063718388053070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_84
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 565
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b713afabcf2d24050800000000000000
+      internalID: 5783416854407688571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_85
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 567
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16529b0eef97e2930800000000000000
+      internalID: 4120364844689466721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_86
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 0
+        width: 493
+        height: 561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a232ae24d45868840800000000000000
+      internalID: 5226010984491655978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_87
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 548
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3b9b90729bd7500800000000000000
+      internalID: 395675919596499881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_88
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 507
+        width: 11
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4c83d8fdff33570800000000000000
+      internalID: 8445375061861909683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_89
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 512
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac73fa0fdda7344b0800000000000000
+      internalID: -5457383229798533174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_90
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 511
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7254885de8600d90800000000000000
+      internalID: -7133586441153260930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_91
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 517
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b504efce2be68d0800000000000000
+      internalID: -2851144783131288798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_92
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 485
+        width: 6
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed36da261fa5eb0d0800000000000000
+      internalID: -3405184275456367650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_93
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 469
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07d2abeb4904c610800000000000000
+      internalID: 1640446385950217999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_94
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 415
+        width: 31
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90708fdb66363c20800000000000000
+      internalID: 3185793623350341786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_95
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 437
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85a9006aaa914e60800000000000000
+      internalID: 7944801274204628364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_96
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 411
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e774490be549cd2b0800000000000000
+      internalID: -5558404705671690370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_97
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 435
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b43da0df40af7c0800000000000000
+      internalID: -4036908631129371777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_98
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 401
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f283ec25c28290ed0800000000000000
+      internalID: -2447380751666235345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_99
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 395
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5b92b06c9241240800000000000000
+      internalID: 4761476636605003188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_100
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 371
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5c697d4ebb37720800000000000000
+      internalID: 2842822381344835063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_101
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 386
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d99c6320090e6dd0800000000000000
+      internalID: -2491043647690335789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_102
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 349
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a1df1c734997020800000000000000
+      internalID: 2340064448594385410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_103
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 354
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d325c776fef5cb310800000000000000
+      internalID: 1422117064180257341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_104
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 319
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd967671485bcd60800000000000000
+      internalID: 7911514208590011899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_105
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 289
+        width: 6
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5e544ad5bcba630800000000000000
+      internalID: 3939465902114071994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_106
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 279
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33fa72048282e2f60800000000000000
+      internalID: 8011384940478836531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_107
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 271
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694ee471a59334a80800000000000000
+      internalID: -8483874213934996330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_108
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 257
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdcef56cd1cd3b0e0800000000000000
+      internalID: -2255216967942148897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_109
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 179
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2a2262523c76fc0800000000000000
+      internalID: -3501615620936260885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_110
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 177
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7412f125cf18266c0800000000000000
+      internalID: -4151612985772662457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_111
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 177
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b79bf9521358610800000000000000
+      internalID: 1622757278400215871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_112
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 99
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905f781bdd4f5d6f0800000000000000
+      internalID: -660352537336482551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_113
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 59
+        width: 19
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba467643eba5cb20800000000000000
+      internalID: 3154116106670983859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_114
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 63
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d58a4824f2078f90800000000000000
+      internalID: -6951584252151822889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_115
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 83
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f914b4358960d20800000000000000
+      internalID: 3244448065079320396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_116
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 79
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcda6af8c949e7100800000000000000
+      internalID: 107686841249344973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_117
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 76
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a281e49f02ab4a0800000000000000
+      internalID: -6576908050692036053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_118
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 34
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84efa2e2df2862f0800000000000000
+      internalID: -979480336160267126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_119
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 39
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6495e335103f940800000000000000
+      internalID: 5328604241149380298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_120
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 30
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75203055438e74e30800000000000000
+      internalID: 4487810865160192599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_121
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 23
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1fdd85f89f32490800000000000000
+      internalID: -7772094137844764207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_122
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 49
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33855980cd6ea8ff0800000000000000
+      internalID: -32960214540658637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_123
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 31
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7595432c1abe7310800000000000000
+      internalID: 1404764763799786874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_124
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 19
+        width: 49
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af8b05e7ed1c5700800000000000000
+      internalID: 530331737940266912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_125
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 31
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc0ae6dacf227ad0800000000000000
+      internalID: -2706047877860684595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_126
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 25
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a68f11c671cb2d0800000000000000
+      internalID: -3261706277197682046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_127
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205f3b06d3672bff0800000000000000
+      internalID: -21825042195942142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_128
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 27
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9f890bd5acacb10800000000000000
+      internalID: 2002635488063191503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_129
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 9
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f26c1226a2dc5ba0800000000000000
+      internalID: -6098768184387804429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_130
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 0
+        width: 9
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f5add673c5a8b30800000000000000
+      internalID: 4290342988159803269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_131
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 31
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ea0fcea7874d890800000000000000
+      internalID: -7434184615525306816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_132
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 29
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0259c8276058d6590800000000000000
+      internalID: -7679335526858713824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_133
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 36
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc7c894a19729f80800000000000000
+      internalID: -8101279625876046593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_134
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 25
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac25b0fa55cd32e30800000000000000
+      internalID: 4477664715103490762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_135
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 25
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2839e77175a7449a0800000000000000
+      internalID: -6249735868408491134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_136
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf59ba1056797540800000000000000
+      internalID: 5006162547216834497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_137
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 18
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6c44e47a297b910800000000000000
+      internalID: 1853111018956572341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_138
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 17
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5cb7193fc018300800000000000000
+      internalID: 252497294366852561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fighters_139
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 0
+        width: 28
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd83daad32a9f1100800000000000000
+      internalID: 80952797099276508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fighters_0: 443207351427095304
+      Fighters_1: 503345046409505008
+      Fighters_10: -3963810674086814571
+      Fighters_100: 2842822381344835063
+      Fighters_101: -2491043647690335789
+      Fighters_102: 2340064448594385410
+      Fighters_103: 1422117064180257341
+      Fighters_104: 7911514208590011899
+      Fighters_105: 3939465902114071994
+      Fighters_106: 8011384940478836531
+      Fighters_107: -8483874213934996330
+      Fighters_108: -2255216967942148897
+      Fighters_109: -3501615620936260885
+      Fighters_11: -7330624355639778091
+      Fighters_110: -4151612985772662457
+      Fighters_111: 1622757278400215871
+      Fighters_112: -660352537336482551
+      Fighters_113: 3154116106670983859
+      Fighters_114: -6951584252151822889
+      Fighters_115: 3244448065079320396
+      Fighters_116: 107686841249344973
+      Fighters_117: -6576908050692036053
+      Fighters_118: -979480336160267126
+      Fighters_119: 5328604241149380298
+      Fighters_12: -2302868301631758450
+      Fighters_120: 4487810865160192599
+      Fighters_121: -7772094137844764207
+      Fighters_122: -32960214540658637
+      Fighters_123: 1404764763799786874
+      Fighters_124: 530331737940266912
+      Fighters_125: -2706047877860684595
+      Fighters_126: -3261706277197682046
+      Fighters_127: -21825042195942142
+      Fighters_128: 2002635488063191503
+      Fighters_129: -6098768184387804429
+      Fighters_13: -1289469465999704799
+      Fighters_130: 4290342988159803269
+      Fighters_131: -7434184615525306816
+      Fighters_132: -7679335526858713824
+      Fighters_133: -8101279625876046593
+      Fighters_134: 4477664715103490762
+      Fighters_135: -6249735868408491134
+      Fighters_136: 5006162547216834497
+      Fighters_137: 1853111018956572341
+      Fighters_138: 252497294366852561
+      Fighters_139: 80952797099276508
+      Fighters_14: -3961451671719099164
+      Fighters_15: -5919715161895249102
+      Fighters_16: 6461405278065480252
+      Fighters_17: -7723288109719766343
+      Fighters_18: 2280264736215964087
+      Fighters_19: -4469794963697672354
+      Fighters_2: 1483065454358146387
+      Fighters_20: 1125198641919581791
+      Fighters_21: -6173894075187810700
+      Fighters_22: 7362450558603178906
+      Fighters_23: -9027580190631896053
+      Fighters_24: -8404140103811329405
+      Fighters_25: -2178911211717325865
+      Fighters_26: -1562545905209070599
+      Fighters_27: -1541507292434712419
+      Fighters_28: 6377068749126873172
+      Fighters_29: 530532878415333228
+      Fighters_3: -438580088245269610
+      Fighters_30: -1129496080826837954
+      Fighters_31: 6927905425382377930
+      Fighters_32: 1790310424144185792
+      Fighters_33: -6012501994184879113
+      Fighters_34: 1528382344908101125
+      Fighters_35: 6920663146447038444
+      Fighters_36: -2598970322453817693
+      Fighters_37: 8678822430521440324
+      Fighters_38: 203149484647680854
+      Fighters_39: -7871859856803421893
+      Fighters_4: -3152101297441424815
+      Fighters_40: 6118573389683286
+      Fighters_41: 2639092010863964912
+      Fighters_42: 8140082617213348753
+      Fighters_43: 5148826145036466349
+      Fighters_44: 2091272142884098810
+      Fighters_45: -1996788702136375744
+      Fighters_46: -7384761649045450276
+      Fighters_47: 6827814793109936657
+      Fighters_48: -4494247257500757055
+      Fighters_49: -8940726312028782513
+      Fighters_5: -9137387801819308723
+      Fighters_50: -3879472028058816153
+      Fighters_51: 3146644913301211950
+      Fighters_52: -9213616821787647452
+      Fighters_53: -425980597499009444
+      Fighters_54: 919071935287325446
+      Fighters_55: 459326399591293943
+      Fighters_56: -2894216533105988204
+      Fighters_57: 5147333720163328457
+      Fighters_58: 8078262372956235824
+      Fighters_59: 3429550440841875515
+      Fighters_6: 4532258243296970525
+      Fighters_60: 3417562581216049864
+      Fighters_61: 7089332232296263003
+      Fighters_62: 1836299982777827696
+      Fighters_63: 1410268669745575549
+      Fighters_64: 4859415633220996090
+      Fighters_65: -3582350831831331768
+      Fighters_66: 523666839500056685
+      Fighters_67: 1316470776581242462
+      Fighters_68: 6872266057905915622
+      Fighters_69: -4720978619403315715
+      Fighters_7: -1301166925858713067
+      Fighters_70: -8302095367155355984
+      Fighters_71: -4070041267783922398
+      Fighters_72: 3776756351178887476
+      Fighters_73: 5345139252154174030
+      Fighters_74: 1496819679920001523
+      Fighters_75: 7267935443765062888
+      Fighters_76: 8549135878849424117
+      Fighters_77: -5841084703785560441
+      Fighters_78: 4517657173206705999
+      Fighters_79: 6953286911959994847
+      Fighters_8: -4775405023611944568
+      Fighters_80: 123666753910319884
+      Fighters_81: -3874409132668163146
+      Fighters_82: 999546651169973230
+      Fighters_83: 5537063718388053070
+      Fighters_84: 5783416854407688571
+      Fighters_85: 4120364844689466721
+      Fighters_86: 5226010984491655978
+      Fighters_87: 395675919596499881
+      Fighters_88: 8445375061861909683
+      Fighters_89: -5457383229798533174
+      Fighters_9: 5705076066860694702
+      Fighters_90: -7133586441153260930
+      Fighters_91: -2851144783131288798
+      Fighters_92: -3405184275456367650
+      Fighters_93: 1640446385950217999
+      Fighters_94: 3185793623350341786
+      Fighters_95: 7944801274204628364
+      Fighters_96: -5558404705671690370
+      Fighters_97: -4036908631129371777
+      Fighters_98: -2447380751666235345
+      Fighters_99: 4761476636605003188
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

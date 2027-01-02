@@ -105,7 +105,7 @@ public class BossController : MonoBehaviour
                 else
                 {
                     horizontalVelocity =
-                        toPlayer.normalized * moveSpeed;
+                        CourtPillar.ChaseDirection(controller, toPlayer) * moveSpeed;
                 }
 
                 break;
